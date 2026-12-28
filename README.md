@@ -45,7 +45,7 @@ claude mcp add yt-studio -s user -- uvx yt-studio-mcp
 | Comments | `list_comments`, `post_video_question`, `reply_to_comment`, `moderate_comment`, `mark_spam`, `delete_comment` |
 | Live | `list_broadcasts`, `create_broadcast`, `list_streams`, `bind_broadcast`, `live_chat_messages`, `post_chat_message`, `delete_chat_message`, `ban_chat_user` |
 | Captions | `list_captions`, `upload_caption`, `download_caption` |
-| Analytics | `channel_report`, `video_report`, `top_videos` |
+| Analytics | `channel_report`, `video_report`, `top_videos`, `video_retention`, `traffic_sources`, `search_terms`, `audience_demographics`, `geography_report`, `compare_periods` |
 | Giveaways | `collect_entries`, `draw_winners`, `make_verification_code`, `check_verification_reply`, `post_winner_reply` |
 | Twitch | `twitch_status`, `twitch_get_channel`, `twitch_set_channel`, `twitch_authorize_url`, `twitch_finish_auth`, `twitch_raid`, `twitch_raid_cancel`, `twitch_raid_candidates` |
 | Meta | `quota_status`, `health_check` |

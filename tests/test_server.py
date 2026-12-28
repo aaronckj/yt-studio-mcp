@@ -21,6 +21,8 @@ EXPECTED = {
     "list_captions", "upload_caption", "download_caption",
     # analytics
     "channel_report", "video_report", "top_videos",
+    "video_retention", "traffic_sources", "search_terms",
+    "audience_demographics", "geography_report", "compare_periods",
     # giveaway
     "collect_entries", "draw_winners", "make_verification_code",
     "check_verification_reply", "post_winner_reply", "export_entries_csv",
